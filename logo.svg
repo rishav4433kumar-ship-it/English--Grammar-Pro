@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" role="img" aria-label="Grammar Pro Logo">
+  <defs>
+    <linearGradient id="gpGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f4c5c"/>
+      <stop offset="100%" stop-color="#0ea5e9"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="88" height="88" rx="22" fill="url(#gpGrad)"/>
+  <path d="M22 66V32c0-3 2.5-5 5.5-5H46v42H27.5C24.5 69 22 67.5 22 66z" fill="#ffffff" opacity="0.95"/>
+  <path d="M74 66V32c0-3-2.5-5-5.5-5H50v42h18.5c3 0 5.5-1.5 5.5-3z" fill="#e0f2fe"/>
+  <circle cx="48" cy="24" r="7" fill="#fbbf24"/>
+  <text x="48" y="55" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" font-weight="900" fill="#0f2530">GP</text>
+</svg>
