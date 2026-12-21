@@ -12,116 +12,137 @@
 </head>
 <body>
   <div class="app-shell">
-    <header class="topbar">
-      <button type="button" class="icon-btn hidden" id="backBtn" aria-label="वापस">←</button>
-      <img src="./logo.svg" alt="Grammar Pro Logo" class="brand-logo" />
-      <div class="topbar-meta">
-        <div class="topbar-title" id="topTitle">Grammar Pro</div>
-        <div class="topbar-sub" id="topSub">Parts of Speech &amp; Tense</div>
-        <div class="social-links">
-          <a class="social-chip" id="ytLink" href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer">YouTube</a>
-          <a class="social-chip" id="waLink" href="https://whatsapp.com/channel/" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+    <!-- Splash / Start Screen (जैसे पहले स्क्रीनशॉट में है, लेकिन Grammar Pro के साथ) -->
+    <section class="splash-screen" id="splashScreen">
+      <div class="splash-card">
+        <img src="./logo.svg" alt="Grammar Pro Logo" class="splash-logo" />
+        <div class="splash-badge">GRAMMAR PRO · OFFLINE PWA</div>
+        <h1 class="splash-title">Grammar Pro</h1>
+        <p class="splash-sub">हर पाठ में नियम + स्ट्रक्चर + उदाहरण + सुनें + पूरा करके आगे बढ़ें</p>
+        <div class="splash-stats">
+          <div class="stat-box"><strong>8</strong><span>Parts</span></div>
+          <div class="stat-box"><strong>54+</strong><span>Lessons</span></div>
+          <div class="stat-box"><strong>270+</strong><span>Practice</span></div>
         </div>
+        <button type="button" class="start-btn" id="startBtn">सीखना शुरू करें →</button>
       </div>
-      <span class="xp-pill" id="xpPill">⚡ 0 XP</span>
-      <button type="button" class="icon-btn" id="themeBtn" aria-label="थीम बदलें">🌙</button>
-    </header>
+    </section>
 
-    <nav class="top-tabs">
-      <button type="button" class="nav-btn active" data-tab="home">होम</button>
-      <button type="button" class="nav-btn" data-tab="quiz">क्विज़</button>
-      <button type="button" class="nav-btn" data-tab="flash">कार्ड</button>
-      <button type="button" class="nav-btn" data-tab="progress">प्रगति</button>
-    </nav>
-
-    <main>
-      <section class="view active" id="view-home">
-        <div class="card">
-          <div class="section-title">टॉपिक चुनें</div>
-          <div class="topic-bar" id="homeTopicBar">
-            <button type="button" class="topic-btn active" data-topic="pos">Parts of Speech</button>
-            <button type="button" class="topic-btn" data-topic="tense">Tense (काल)</button>
+    <div class="app-main hidden" id="appMain">
+      <header class="topbar">
+        <button type="button" class="icon-btn hidden" id="backBtn" aria-label="वापस">←</button>
+        <img src="./logo.svg" alt="Grammar Pro Logo" class="brand-logo" />
+        <div class="topbar-meta">
+          <div class="topbar-title" id="topTitle">Grammar Pro</div>
+          <div class="topbar-sub" id="topSub">Parts of Speech &amp; Tense</div>
+          <div class="social-links">
+            <a class="social-chip" id="ytLink" href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer">YouTube</a>
+            <a class="social-chip" id="waLink" href="https://whatsapp.com/channel/" target="_blank" rel="noopener noreferrer">WhatsApp</a>
           </div>
-          <div id="topicDefBox" class="def-box"></div>
-          <div id="homeList"></div>
         </div>
+        <span class="xp-pill" id="xpPill">⚡ 0 XP</span>
+        <button type="button" class="icon-btn" id="themeBtn" aria-label="थीम बदलें">🌙</button>
+      </header>
 
-        <div class="card">
-          <div class="section-title">Grammar Books / Combo Links</div>
-          <div class="book-item">
-            <div>
-              <strong>Oxford Junior English Grammar + Translation</strong>
-              <div class="muted-sm">2 Books Combo Set (शुरुआती अभ्यास के लिए)</div>
+      <nav class="top-tabs">
+        <button type="button" class="nav-btn active" data-tab="home">होम</button>
+        <button type="button" class="nav-btn" data-tab="quiz">क्विज़</button>
+        <button type="button" class="nav-btn" data-tab="flash">कार्ड</button>
+        <button type="button" class="nav-btn" data-tab="progress">प्रगति</button>
+      </nav>
+
+      <main>
+        <section class="view active" id="view-home">
+          <div class="card">
+            <div class="section-title">टॉपिक चुनें</div>
+            <div class="topic-bar" id="homeTopicBar">
+              <button type="button" class="topic-btn active" data-topic="pos">Parts of Speech</button>
+              <button type="button" class="topic-btn" data-topic="tense">Tense (काल)</button>
             </div>
-            <a class="book-btn" href="https://fktr.in/7E1R4P7" target="_blank" rel="noopener noreferrer">Flipkart</a>
+            <div id="topicDefBox" class="def-box"></div>
+            <div id="homeList"></div>
           </div>
-          <div class="book-item">
-            <div>
-              <strong>Oxford Current English Grammar + Translation</strong>
-              <div class="muted-sm">2 Books Combo Set (एडवांस नियम और अनुवाद)</div>
+
+          <div class="card">
+            <div class="section-title">Grammar Books / Combo Links</div>
+            <div class="book-item">
+              <div>
+                <strong>Oxford Junior English Grammar + Translation</strong>
+                <div class="muted-sm">2 Books Combo Set (शुरुआती अभ्यास के लिए)</div>
+              </div>
+              <a class="book-btn" href="https://fktr.in/7E1R4P7" target="_blank" rel="noopener noreferrer">Flipkart</a>
             </div>
-            <a class="book-btn" href="https://fktr.in/sr9YJVs" target="_blank" rel="noopener noreferrer">Flipkart</a>
+            <div class="book-item">
+              <div>
+                <strong>Oxford Current English Grammar + Translation</strong>
+                <div class="muted-sm">2 Books Combo Set (एडवांस नियम और अनुवाद)</div>
+              </div>
+              <a class="book-btn" href="https://fktr.in/sr9YJVs" target="_blank" rel="noopener noreferrer">Flipkart</a>
+            </div>
           </div>
-        </div>
-      </section>
+        </section>
 
-      <section class="view" id="view-lesson">
-        <div class="card">
-          <h2 id="lessonTitle" style="margin:0 0 4px;"></h2>
-          <div id="lessonHi" class="muted-sm" style="margin-bottom:10px;"></div>
-          <p id="lessonDef" style="margin:0 0 12px;line-height:1.55;"></p>
-          <div id="lessonExamples"></div>
-          <div class="btn-row" style="margin-top:12px;">
-            <button type="button" class="btn btn-primary" id="markDoneBtn">पाठ पूरा करें (+20 XP)</button>
+        <section class="view" id="view-lesson">
+          <div class="card">
+            <h2 id="lessonTitle" style="margin:0 0 4px;"></h2>
+            <div id="lessonHi" class="muted-sm" style="margin-bottom:10px;"></div>
+            <p id="lessonDef" style="margin:0 0 12px;line-height:1.55;"></p>
+            <div id="lessonParts"></div>
+            <div id="lessonStructures"></div>
+            <div id="lessonExamples"></div>
+            <div class="btn-row" style="margin-top:12px;">
+              <button type="button" class="btn btn-soft" id="speakBtn">🔊 सुनें</button>
+              <button type="button" class="btn btn-primary" id="markDoneBtn">पाठ पूरा करें (+20 XP)</button>
+            </div>
           </div>
-        </div>
-      </section>
+        </section>
 
-      <section class="view" id="view-quiz">
-        <div class="card">
-          <div class="section-title">त्वरित क्विज़</div>
-          <div id="quizBox"></div>
-          <div class="btn-row" style="margin-top:10px;">
-            <button type="button" class="btn btn-primary" id="nextQuizBtn">अगला प्रश्न</button>
+        <section class="view" id="view-quiz">
+          <div class="card">
+            <div class="section-title">त्वरित क्विज़</div>
+            <div id="quizBox"></div>
+            <div class="btn-row" style="margin-top:10px;">
+              <button type="button" class="btn btn-primary" id="nextQuizBtn">अगला प्रश्न</button>
+            </div>
           </div>
-        </div>
-      </section>
+        </section>
 
-      <section class="view" id="view-flash">
-        <div class="card">
-          <div class="section-title">फ़्लैशकार्ड</div>
-          <div class="flash-card" id="flashCard">
-            <div id="flashFront" style="font-size:20px;font-weight:800;"></div>
-            <div id="flashBack" class="muted-sm" style="margin-top:8px;display:none;"></div>
+        <section class="view" id="view-flash">
+          <div class="card">
+            <div class="section-title">फ़्लैशकार्ड</div>
+            <div class="flash-card" id="flashCard">
+              <div id="flashFront" style="font-size:20px;font-weight:800;"></div>
+              <div id="flashBack" class="muted-sm" style="margin-top:8px;display:none;"></div>
+            </div>
+            <div class="btn-row" style="margin-top:10px;">
+              <button type="button" class="btn btn-soft" id="flipFlashBtn">अर्थ देखें</button>
+              <button type="button" class="btn btn-primary" id="nextFlashBtn">अगला कार्ड</button>
+            </div>
           </div>
-          <div class="btn-row" style="margin-top:10px;">
-            <button type="button" class="btn btn-soft" id="flipFlashBtn">अर्थ देखें</button>
-            <button type="button" class="btn btn-primary" id="nextFlashBtn">अगला कार्ड</button>
+        </section>
+
+        <section class="view" id="view-progress">
+          <div class="card">
+            <div class="section-title">कुल प्रगति</div>
+            <div id="progSummary" style="font-size:15px;font-weight:800;"></div>
+            <div id="progSub" class="muted-sm" style="margin-top:4px;"></div>
           </div>
-        </div>
-      </section>
 
-      <section class="view" id="view-progress">
-        <div class="card">
-          <div class="section-title">कुल प्रगति</div>
-          <div id="progSummary" style="font-size:15px;font-weight:800;"></div>
-          <div id="progSub" class="muted-sm" style="margin-top:4px;"></div>
-        </div>
-
-        <div class="card">
-          <div class="section-title">हर भाग की प्रगति (क्लिक करके देखें)</div>
-          <div class="topic-bar" id="progTopicBar">
-            <button type="button" class="topic-btn" data-ptopic="pos">Parts of Speech</button>
-            <button type="button" class="topic-btn" data-ptopic="tense">Tense (काल)</button>
+          <div class="card">
+            <div class="section-title">हर भाग की प्रगति (क्लिक करके देखें)</div>
+            <div class="topic-bar" id="progTopicBar">
+              <button type="button" class="topic-btn" data-ptopic="pos">Parts of Speech</button>
+              <button type="button" class="topic-btn" data-ptopic="tense">Tense (काल)</button>
+            </div>
+            <div id="progBars"></div>
           </div>
-          <div id="progBars"></div>
-        </div>
 
-        <div class="card">
-          <button type="button" class="btn btn-danger" id="resetBtn" style="width:100%;">सभी प्रगति रीसेट करें</button>
-        </div>
-      </section>
-    </main>
+          <div class="card">
+            <button type="button" class="btn btn-danger" id="resetBtn" style="width:100%;">सभी प्रगति रीसेट करें</button>
+          </div>
+        </section>
+      </main>
+    </div>
   </div>
 
   <script src="./app.js"></script>

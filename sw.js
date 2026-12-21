@@ -1,4 +1,4 @@
-const CACHE_NAME = "grammar-pro-v2";
+const CACHE_NAME = "grammar-pro-v3";
 const ASSETS = ["./", "./index.html", "./styles.css", "./app.js", "./sw.js", "./logo.svg", "./manifest.json"];
 
 self.addEventListener("install", (event) => {
